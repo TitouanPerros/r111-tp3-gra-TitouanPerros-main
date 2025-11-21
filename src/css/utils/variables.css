@@ -1,0 +1,51 @@
+/* Couleurs */
+:root {
+  /* Mode 1 */
+  /* color */
+  --dark: #000000;
+  --light: #ffffff;
+  --tonique: #ffd800;
+  --tonique-light: #eee0c5;
+  --gray-100: #f5f5f5;
+  --gray-200: #e5e5e5;
+  --gray-300: #d4d4d4;
+  --gray-400: #a1a1a1;
+  --gray-500: #737373;
+  --gray-600: #525252;
+  --gray-700: #404040;
+  --gray-800: #262626;
+  --gray-900: #171717;
+}
+/* Typographie */
+:root {
+  /* Mode 1 */
+  /* number */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+  --text-7xl: 4.5rem;
+  /* string */
+  --font-sans: Inter;
+}
+/* Spaces */
+:root {
+  /* Mode 1 */
+  /* number */
+  --space-sm: 0.125rem;
+  --space-base: 0.25rem;
+  --space-unit: 0.25rem;
+  --space-md: 0.5rem;
+  --space-lg: 0.75rem;
+  --space-xl: 1rem;
+  --space-2xl: 1.25rem;
+  --space-3xl: 1.5rem;
+  --space-4xl: 2rem;
+  --space-5xl: 2.5rem;
+  --space-6xl: 3.25rem;
+}
